@@ -1,0 +1,35 @@
+# OS temp files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# NotebookLM / Firebase local temp
+notebooks.json
+.firebase/
+.cache/
+firebase-debug.log*
